@@ -1,5 +1,3 @@
-<img width="558" height="588" alt="image" src="https://github.com/user-attachments/assets/03bf3225-c778-4978-b7fb-7fd7613a55e6" /># Qiyana
-
 This is an Rust implementation of the Qiyana scheme, introduiced in "Qiyana: Enabling Boolean Queries for Oblivious Document Ranking and Retrieval".
 
 # Build
