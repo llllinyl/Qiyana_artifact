@@ -150,4 +150,17 @@ python <file_name>.py
 # Citation
 This work has been accepted by IEEE TDSC! To cite Qiyana in academic papers, please use the following entry:
 ```bibtex
+@ARTICLE{11844002,
+author={Lin, Yuliang and Wang, Baosheng and Wang, Yi and Chen, Rongmao},
+journal={ IEEE Transactions on Dependable and Secure Computing },
+title={{ Qiyana: Enabling Boolean Queries for Oblivious Document Ranking and Retrieval }},
+year={5555},
+volume={},
+number={01},
+ISSN={1941-0018},
+pages={1-18},
+url = {https://doi.ieeecomputersociety.org/10.1109/TDSC.2026.3762088},
+publisher={IEEE Computer Society},
+address={Los Alamitos, CA, USA},
+month=dec}
 ```
